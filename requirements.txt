@@ -1,0 +1,8 @@
+pillow>=10.0.0
+pyautogui>=0.9.54
+requests>=2.31.0
+pyperclip>=1.8.2
+sounddevice>=0.4.6
+edge-tts>=6.1.12
+# Optional faster screen capture backend:
+# mss>=9.0.1

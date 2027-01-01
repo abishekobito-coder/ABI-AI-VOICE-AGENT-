@@ -1,0 +1,18 @@
+{
+  "provider": "auto",
+  "ai_studio_api_key": "",
+  "nvidia_api_key": "",
+  "custom_api_key": "",
+  "custom_base_url": "https://openrouter.ai/api/v1",
+  "ai_studio_model": "gemini-2.5-flash",
+  "nvidia_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "custom_model": "gpt-4o-mini",
+  "max_steps": 18,
+  "step_delay": 0.2,
+  "image_max_width": 1024,
+  "jpeg_quality": 55,
+  "hide_during_capture": true,
+  "allow_shell": true,
+  "always_on_top": true,
+  "voice_reply": true
+}
